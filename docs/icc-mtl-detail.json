@@ -1,6 +1,6 @@
 {
  "name": "ICC Montréal (détaillé)",
- "updated": "2026-12-02T06:32:36.744853+00:00",
+ "updated": "2026-12-03T10:58:40.058603+00:00",
  "events": [
   {
    "title": "MLA- Rép., Prière et Comfrat - Salle Zoé",
@@ -10275,18 +10275,6 @@
    "source": "MTL"
   },
   {
-   "title": "EJP - After Church - Anniversaire EJP",
-   "date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "start": null,
-   "end": null,
-   "location": "",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-dea2fb1ea64cd4ad@icc-agenda",
-   "source": "MTL"
-  },
-  {
    "title": "EJP - Culte des jeunes - Salle Zoé",
    "date": "2026-12-06",
    "end_date": "2026-12-06",
@@ -10491,18 +10479,6 @@
    "source": "MTL"
   },
   {
-   "title": "(MFC - Agapé )?",
-   "date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "start": null,
-   "end": null,
-   "location": "",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-c371911b05c39919@icc-agenda",
-   "source": "MTL"
-  },
-  {
    "title": "Culte - Salle Zoé",
    "date": "2026-12-13",
    "end_date": "2026-12-13",
@@ -10512,6 +10488,18 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-7d7291f993eab19b@icc-agenda",
+   "source": "MTL"
+  },
+  {
+   "title": "EJP - After Church - Anniversaire EJP",
+   "date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "start": null,
+   "end": null,
+   "location": "",
+   "description": "",
+   "sheet": "Décembre",
+   "uid": "mtl-detail-8c9d10fe21d6d699@icc-agenda",
    "source": "MTL"
   },
   {
