@@ -1,6 +1,6 @@
 {
  "name": "ICC Montréal (détaillé)",
- "updated": "2026-12-07T22:28:39.311835+00:00",
+ "updated": "2026-12-08T21:08:29.254059+00:00",
  "events": [
   {
    "title": "MLA- Rép., Prière et Comfrat - Salle Zoé",
@@ -10323,18 +10323,6 @@
    "source": "MTL"
   },
   {
-   "title": "La bonne Part - Pst. Célestin - Salle Zoé",
-   "date": "2026-12-08",
-   "end_date": "2026-12-08",
-   "start": null,
-   "end": null,
-   "location": "Salle Zoé",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-2eee3b93830fc0f8@icc-agenda",
-   "source": "MTL"
-  },
-  {
    "title": "MDP - EJP- Zoom",
    "date": "2026-12-09",
    "end_date": "2026-12-09",
@@ -10551,18 +10539,6 @@
    "source": "MTL"
   },
   {
-   "title": "La bonne Part - Pst. Célestin - Salle Zoé",
-   "date": "2026-12-15",
-   "end_date": "2026-12-15",
-   "start": null,
-   "end": null,
-   "location": "Salle Zoé",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-a703e5d3ca9b75f0@icc-agenda",
-   "source": "MTL"
-  },
-  {
    "title": "PCNC - Salle Havila",
    "date": "2026-12-15",
    "end_date": "2026-12-15",
@@ -10623,7 +10599,7 @@
    "source": "MTL"
   },
   {
-   "title": "EJP - FIJ de Célébration",
+   "title": "Pas de FI",
    "date": "2026-12-17",
    "end_date": "2026-12-17",
    "start": null,
@@ -10631,19 +10607,7 @@
    "location": "",
    "description": "",
    "sheet": "Décembre",
-   "uid": "mtl-detail-f406cdf2b869623e@icc-agenda",
-   "source": "MTL"
-  },
-  {
-   "title": "MiFI - Famille d'impact",
-   "date": "2026-12-17",
-   "end_date": "2026-12-17",
-   "start": null,
-   "end": null,
-   "location": "",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-6301d67d392b5d70@icc-agenda",
+   "uid": "mtl-detail-85e0c09141bcfcd5@icc-agenda",
    "source": "MTL"
   },
   {
@@ -10764,18 +10728,6 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-3a745a1f470ede5a@icc-agenda",
-   "source": "MTL"
-  },
-  {
-   "title": "La bonne Part - Pst. Célestin - Salle Zoé",
-   "date": "2026-12-22",
-   "end_date": "2026-12-22",
-   "start": null,
-   "end": null,
-   "location": "Salle Zoé",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-fb9226290292b620@icc-agenda",
    "source": "MTL"
   },
   {
@@ -10956,18 +10908,6 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-de9cf0f136abb764@icc-agenda",
-   "source": "MTL"
-  },
-  {
-   "title": "La bonne Part - Pst. Célestin - Salle Zoé",
-   "date": "2026-12-29",
-   "end_date": "2026-12-29",
-   "start": null,
-   "end": null,
-   "location": "Salle Zoé",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-0a017fb07ce6fc17@icc-agenda",
    "source": "MTL"
   },
   {
