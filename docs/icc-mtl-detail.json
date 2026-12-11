@@ -1,6 +1,6 @@
 {
  "name": "ICC Montréal (détaillé)",
- "updated": "2026-12-09T23:53:04.935725+00:00",
+ "updated": "2026-12-11T02:19:22.169919+00:00",
  "events": [
   {
    "title": "MLA- Rép., Prière et Comfrat - Salle Zoé",
@@ -10452,6 +10452,18 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-c034f9de9a917000@icc-agenda",
+   "source": "MTL"
+  },
+  {
+   "title": "Répétition Noël, on est ensemble - Salle Zoé",
+   "date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "location": "Salle Zoé",
+   "description": "",
+   "sheet": "Décembre",
+   "uid": "mtl-detail-c987514cc22f4156@icc-agenda",
    "source": "MTL"
   },
   {
