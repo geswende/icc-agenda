@@ -1,6 +1,6 @@
 {
  "name": "ICC Montréal (détaillé)",
- "updated": "2026-12-11T02:19:22.169919+00:00",
+ "updated": "2026-12-12T02:08:57.712874+00:00",
  "events": [
   {
    "title": "MLA- Rép., Prière et Comfrat - Salle Zoé",
@@ -10740,6 +10740,18 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-3a745a1f470ede5a@icc-agenda",
+   "source": "MTL"
+  },
+  {
+   "title": "Répétition Nuit de la traversée - Salle Zoé",
+   "date": "2026-12-22",
+   "end_date": "2026-12-22",
+   "start": null,
+   "end": null,
+   "location": "Salle Zoé",
+   "description": "",
+   "sheet": "Décembre",
+   "uid": "mtl-detail-7276d287e290af39@icc-agenda",
    "source": "MTL"
   },
   {
