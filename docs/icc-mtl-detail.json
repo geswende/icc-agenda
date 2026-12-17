@@ -1,6 +1,6 @@
 {
  "name": "ICC Montréal (détaillé)",
- "updated": "2026-12-16T19:16:40.330859+00:00",
+ "updated": "2026-12-17T15:37:10.973891+00:00",
  "events": [
   {
    "title": "MLA- Rép., Prière et Comfrat - Salle Zoé",
@@ -10875,18 +10875,6 @@
    "source": "MTL"
   },
   {
-   "title": "Impact Junior - Culte d'ensemble - Salle Eden",
-   "date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "start": null,
-   "end": null,
-   "location": "Salle Eden",
-   "description": "",
-   "sheet": "Décembre",
-   "uid": "mtl-detail-e855048ae45c8cf4@icc-agenda",
-   "source": "MTL"
-  },
-  {
    "title": "Rencontre des responsables - Salle VIP2",
    "date": "2026-12-27",
    "end_date": "2026-12-27",
@@ -10896,6 +10884,30 @@
    "description": "",
    "sheet": "Décembre",
    "uid": "mtl-detail-b4e9a3110ed52425@icc-agenda",
+   "source": "MTL"
+  },
+  {
+   "title": "Impact Junior - Culte d'ensemble - Salle Eden (10h)",
+   "date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "start": "10:00",
+   "end": null,
+   "location": "Salle Eden",
+   "description": "",
+   "sheet": "Décembre",
+   "uid": "mtl-detail-f3af14c30dd9d165@icc-agenda",
+   "source": "MTL"
+  },
+  {
+   "title": "Rencontre Impact Héritage- Salle Eden (17h)",
+   "date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "start": "17:00",
+   "end": null,
+   "location": "Salle Eden",
+   "description": "",
+   "sheet": "Décembre",
+   "uid": "mtl-detail-16fa5b0611ee4d0c@icc-agenda",
    "source": "MTL"
   },
   {
